@@ -1,7 +1,7 @@
 using UnityEngine;
 using TMPro;
 
-// Tela que aparece antes de todo minigame: a instrutora explica o procedimento
+// Tela que aparece antes de todo minigame: o instrutor (Mab) explica o procedimento
 // (como jogar, para que serve e como fazer com segurança) num balão de fala,
 // e do lado tem uma mostra do minigame com um "dedo" mostrando o que fazer.
 // O minigame só começa quando o jogador aperta COMEÇAR.

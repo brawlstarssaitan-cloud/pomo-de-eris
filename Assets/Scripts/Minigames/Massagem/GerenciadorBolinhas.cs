@@ -85,7 +85,7 @@ public class MassagemMinigame : MinigameBase
         textoMeta.text = "Meta: " + pontosParaGanhar;
         AtualizarPlacar();
 
-        // Espera um instante e começa o jogo (a explicação fica na tela da Mab, antes)
+        // Espera um instante e começa o jogo (a explicação fica na tela do Mab, antes)
         Invoke(nameof(ComecarPartida), 0.5f);
     }
 

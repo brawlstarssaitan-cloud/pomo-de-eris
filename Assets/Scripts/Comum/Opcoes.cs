@@ -2,7 +2,7 @@ using UnityEngine;
 
 // As opções do menu e da pausa (volume da música, volume dos efeitos, sensibilidade do mouse, dicas).
 // Ficam guardadas no PlayerPrefs: continuam salvas mesmo depois de fechar o jogo.
-// O menu muda os valores; a música, a câmera e a tela da Mab leem daqui.
+// O menu muda os valores; a música, a câmera e a tela do Mab leem daqui.
 public static class Opcoes
 {
     public static float VolumeMusica
@@ -24,7 +24,7 @@ public static class Opcoes
         set { PlayerPrefs.SetFloat("SensibilidadeMouse", value); }
     }
 
-    // Mostrar a tela da Mab (explicação) antes de cada minigame
+    // Mostrar a tela do Mab (explicação) antes de cada minigame
     public static bool MostrarDicas
     {
         get { return PlayerPrefs.GetInt("MostrarDicas", 1) == 1; }

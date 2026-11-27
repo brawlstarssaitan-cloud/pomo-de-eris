@@ -43,11 +43,9 @@ crashlytics-build.properties
 Thumbs.db
 Desktop.ini
 
-# --- Controle de versão do grupo (Plastic SCM) e arquivos locais ---
+# --- Controle de versão do grupo (Plastic SCM) ---
 .plastic/
 ignore.conf
-.mcp.json
-UnityObjectDiffs.cs
 
 # --- Pacotes da Unity Asset Store: a licença não deixa publicar.
 #     Quem baixar o projeto importa eles de graça pela Asset Store (ver o README). ---
