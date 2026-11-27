@@ -1,6 +1,6 @@
 # Pomo de Éris
 
-Jogo educativo feito em Unity como Trabalho de Conclusão de Curso. O jogador atende a cliente **Lana** numa clínica estética e faz 6 procedimentos — massagem, manicure, depilação, bronzeamento, relaxamento hidro e micropigmentação. Cada procedimento é um minigame, e antes de cada um o instrutor **Mab** explica como ele é feito, para que serve e os cuidados de segurança.
+Jogo promocional feito em Unity como Trabalho de Conclusão de Curso, para divulgar os serviços de uma clínica estética de um jeito divertido. O jogador atende a cliente **Lana** numa clínica estética e faz 6 procedimentos — massagem, manicure, depilação, bronzeamento, relaxamento hidro e micropigmentação. Cada procedimento é um minigame, e antes de cada um o instrutor **Mab** explica como ele é feito, para que serve e os cuidados de segurança.
 
 ![Manicure](Prints/Manicure%202.png)
 
