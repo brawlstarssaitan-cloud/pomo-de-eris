@@ -1,0 +1,18 @@
+# Os arquivos são guardados exatamente como estão (o projeto também usa o Plastic SCM,
+# então o Git não pode mexer nas quebras de linha).
+
+# Arquivos binários (imagens, sons, modelos, fontes)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.psd binary
+*.wav binary
+*.flac binary
+*.mp3 binary
+*.ogg binary
+*.fbx binary
+*.blend binary
+*.blend1 binary
+*.obj binary
+*.ttf binary
+*.otf binary

@@ -1,0 +1,67 @@
+# --- Unity: pastas geradas (o Unity recria sozinho) ---
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/ProfilerCaptures/
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+
+# --- Visual Studio / VS Code / Rider ---
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# --- Outros ---
+*.unitypackage
+*.apk
+*.aab
+sysinfo.txt
+crashlytics-build.properties
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Controle de versão do grupo (Plastic SCM) e arquivos locais ---
+.plastic/
+ignore.conf
+.mcp.json
+UnityObjectDiffs.cs
+
+# --- Pacotes da Unity Asset Store: a licença não deixa publicar.
+#     Quem baixar o projeto importa eles de graça pela Asset Store (ver o README). ---
+/Assets/Gogo Casual Pack/
+/Assets/Gogo Casual Pack.meta
+/Assets/WindowAndDoorsPack01/
+/Assets/WindowAndDoorsPack01.meta
+/Assets/Furniture Mega Pack/
+/Assets/Furniture Mega Pack.meta
+
+# --- Fotos de pessoas reais (quadros da clínica): ficam só no projeto do grupo ---
+/Assets/Clinica/Texturas/Foto 1.jpeg
+/Assets/Clinica/Texturas/Foto 1.jpeg.meta
+/Assets/Clinica/Texturas/Foto 2.jpeg
+/Assets/Clinica/Texturas/Foto 2.jpeg.meta
+/Assets/Clinica/Texturas/Foto 3.jpeg
+/Assets/Clinica/Texturas/Foto 3.jpeg.meta
